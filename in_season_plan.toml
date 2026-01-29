@@ -1,0 +1,217 @@
+title = "In Season Program - Non Match Week"
+
+# Exercise Definitions
+# Each exercise has a unique ID, name, default sets/reps, and default RM%
+[[exercises]]
+id = "high_pull"
+name = "High Pull"
+sets = 5
+reps = 3
+rm_percent = "60%-70%"
+category = "power"
+
+[[exercises]]
+id = "pull_up"
+name = "Pull Up"
+sets = 4
+reps = 5
+rm_percent = ""
+category = "strength"
+
+[[exercises]]
+id = "norwegian_conditioning"
+name = "Norwegian 4x4 Conditioning"
+rm_percent = ""
+category = "conditioning"
+
+[[exercises]]
+id = "zercher_lunge"
+name = "Zercher Lunge"
+sets = 3
+reps = 5
+rm_percent = "70%"
+category = "strength"
+
+[[exercises]]
+id = "barbell_row"
+name = "Barbell Row"
+sets = 3
+reps = 8
+rm_percent = "70%"
+category = "strength"
+
+[[exercises]]
+id = "nordic_curl"
+name = "Nordic Curl"
+sets = 5
+reps = 5
+rm_percent = ""
+category = "strength"
+
+[[exercises]]
+id = "overhead_press"
+name = "Overhead Press"
+sets = 5
+reps = 3
+rm_percent = "80%"
+category = "strength"
+
+[[exercises]]
+id = "incline_bench"
+name = "Incline Bench Press"
+sets = 5
+reps = 5
+rm_percent = "80%"
+category = "strength"
+
+[[exercises]]
+id = "max_sprint"
+name = "Max Sprint, 20-40 yd, EMOM 10m"
+rm_percent = ""
+category = "power"
+
+[[exercises]]
+id = "back_box_squat"
+name = "Back Box Squat"
+sets = 5
+reps = 3
+rm_percent = "80%-90%"
+category = "strength"
+
+[[exercises]]
+id = "zercher_box_squat"
+name = "Zercher Box Squat"
+sets = 3
+reps = 5
+rm_percent = "70%"
+category = "strength"
+
+[[exercises]]
+id = "overhead_push_press"
+name = "Overhead Push Press"
+sets = 5
+reps = 3
+rm_percent = "80%"
+category = "power"
+
+[[exercises]]
+id = "box_jump"
+name = "Box Jump"
+sets = 4
+reps = 5
+rm_percent = ""
+category = "power"
+
+[[exercises]]
+id = "depth_drop"
+name = "Depth Drop"
+sets = 4
+reps = 5
+rm_percent = ""
+category = "power"
+
+[[exercises]]
+id = "deadlift"
+name = "Deadlift"
+sets = 4
+reps = 4
+rm_percent = "80%"
+category = "strength"
+
+[[exercises]]
+id = "neck_isometric"
+name = "Neck isometric"
+sets = 3
+reps = "30s"
+rm_percent = ""
+category = "accessory"
+
+[[exercises]]
+id = "neck_flexion"
+name = "Neck Flexion"
+sets = 3
+reps = 20
+rm_percent = "light"
+category = "accessory"
+
+[[exercises]]
+id = "neck_flexion_side"
+name = "Neck Flexion, side to side"
+sets = 3
+reps = 15
+rm_percent = "light"
+category = "accessory"
+
+# Day Programming
+# Each day lists exercises by ID with optional overrides for sets/reps/rm_percent
+[[days]]
+day = "Monday"
+day_note = "(Practice Day)"
+exercises = [
+  { id = "high_pull" },
+  { id = "pull_up" },
+]
+
+[[days]]
+day = "Tuesday"
+exercises = [
+  { id = "norwegian_conditioning" },
+  { id = "zercher_lunge" },
+  { id = "barbell_row" },
+  { id = "nordic_curl" },
+]
+
+[[days]]
+day = "Wednesday"
+day_note = "(Practice Day)"
+exercises = [
+  { id = "overhead_press" },
+  { id = "incline_bench" },
+]
+
+[[days]]
+day = "Thursday"
+day_note = "(Contrast)"
+exercises = [
+  { id = "max_sprint" },
+  { id = "back_box_squat" },
+  { id = "zercher_box_squat" },
+  { id = "box_jump" },
+  { id = "depth_drop" },
+]
+
+[[days]]
+day = "Friday"
+exercises = [
+  { id = "overhead_push_press" },
+  { id = "incline_bench" },
+  { id = "nordic_curl" },
+]
+
+[[days]]
+day = "Saturday"
+exercises = [
+  { id = "norwegian_conditioning" },
+  { id = "high_pull" },
+  { id = "deadlift" },
+]
+
+[[days]]
+day = "Sunday"
+exercises = [
+  { id = "max_sprint" },
+  { id = "zercher_box_squat" },
+  { id = "neck_isometric" },
+  { id = "neck_flexion" },
+  { id = "neck_flexion_side" },
+]
+
+notes = [
+  "Attempt to add 2.5lb each week to upper body, 5lb each week to lower body. We're in season and this is a marathon, not a sprint",
+  "Use match weeks for de-loading and focus on conditioning, if lifting drop load to 50% of match week. We've enough for them for that to work",
+  "Norwegian 4x4 - warm up for 5-10 minutes, then 4 minutes at max sustainable pace, followed by 3 minutes walk or light jog. Repeat 4 times.",
+  "Regress Nordic Curls using bands first, and reducing incline second",
+  "Alternate snatch and clean grips for high pulls each session",
+  "If need to cut a workout short due to time availability prioritize the conditioning, then the sprinting, then the power, then the strength",
+  "Drop sets, but keep reps, if feeling beat up and needing more recovery",
+]
