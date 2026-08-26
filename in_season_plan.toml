@@ -13,16 +13,16 @@ category = "power"
 [[exercises]]
 id = "pull_up"
 name = "Pull Up"
-sets = 4
+sets = 3
 reps = 5
 rm_percent = ""
 category = "strength"
 
 [[exercises]]
-id = "norwegian_conditioning"
+id = "norwegian_fitness"
 name = "Norwegian 4x4 Conditioning"
 rm_percent = ""
-category = "conditioning"
+category = "fitness"
 
 [[exercises]]
 id = "zercher_lunge"
@@ -33,10 +33,10 @@ rm_percent = "70%"
 category = "strength"
 
 [[exercises]]
-id = "barbell_row"
-name = "Barbell Row"
+id = "single_arm_row"
+name = "Single Arm Row"
 sets = 3
-reps = 8
+reps = 10
 rm_percent = "70%"
 category = "strength"
 
@@ -59,7 +59,7 @@ category = "strength"
 [[exercises]]
 id = "incline_bench"
 name = "Incline Bench Press"
-sets = 5
+sets = 3
 reps = 5
 rm_percent = "80%"
 category = "strength"
@@ -71,10 +71,10 @@ rm_percent = ""
 category = "power"
 
 [[exercises]]
-id = "back_box_squat"
-name = "Back Box Squat"
-sets = 5
-reps = 3
+id = "ssb_box_squat"
+name = "Safety Squat Bar Box Squat"
+sets = 3
+reps = 5
 rm_percent = "80%-90%"
 category = "strength"
 
@@ -89,9 +89,17 @@ category = "strength"
 [[exercises]]
 id = "overhead_push_press"
 name = "Overhead Push Press"
-sets = 5
-reps = 3
+sets = 3
+reps = 5
 rm_percent = "80%"
+category = "power"
+
+[[exercises]]
+id = "landmine_press"
+name = "Landmine Press"
+sets = 3
+reps = 5
+rm_percent = ""
 category = "power"
 
 [[exercises]]
@@ -103,19 +111,19 @@ rm_percent = ""
 category = "power"
 
 [[exercises]]
-id = "depth_drop"
-name = "Depth Drop"
+id = "depth_drop_and_jump"
+name = "Depth Drop and Jump"
 sets = 4
-reps = 5
+reps = 4
 rm_percent = ""
 category = "power"
 
 [[exercises]]
 id = "deadlift"
 name = "Deadlift"
-sets = 4
-reps = 4
-rm_percent = "80%"
+sets = 3
+reps = 5
+rm_percent = "75%"
 category = "strength"
 
 [[exercises]]
@@ -142,57 +150,88 @@ reps = 15
 rm_percent = "light"
 category = "accessory"
 
+[[exercises]]
+id = "trap_bar_jump"
+name = "Trap Bar Jump"
+sets = 5
+reps = 3
+rm_percent = ""
+category = "accessory"
+
+[[exercises]]
+id = "face_pull"
+name = "Face Pull"
+sets = 3
+reps = 5
+rm_percent = "80%"
+category = "accessory"
+
+[[exercises]]
+id = "dumbell_snatch"
+name = "Dumbell Snatch"
+sets = 3
+reps = 10
+rm_percent = ""
+category = "accessory"
+
 # Day Programming
 # Each day lists exercises by ID with optional overrides for sets/reps/rm_percent
 [[days]]
 day = "Monday"
 day_note = "(Practice Day)"
 exercises = [
+  { id = "trap_bar_jump" },
   { id = "high_pull" },
-  { id = "pull_up" },
+  { id = "dumbell_snatch" },
+  { id = "landmine_press" },
+  { id = "face_pull" },
 ]
 
 [[days]]
 day = "Tuesday"
 exercises = [
-  { id = "norwegian_conditioning" },
-  { id = "zercher_lunge" },
-  { id = "barbell_row" },
-  { id = "nordic_curl" },
+  { id = "ssb_box_squat" },
+  { id = "single_arm_row" },
+  { id = "deadlift" },
+  { id = "norwegian_fitness" },
 ]
 
 [[days]]
 day = "Wednesday"
 day_note = "(Practice Day)"
 exercises = [
-  { id = "overhead_press" },
-  { id = "incline_bench" },
+  { id = "trap_bar_jump" },
+  { id = "high_pull" },
+  { id = "dumbell_snatch" },
+  { id = "landmine_press" },
+  { id = "face_pull" },
 ]
 
 [[days]]
 day = "Thursday"
-day_note = "(Contrast)"
+day_note = ""
 exercises = [
   { id = "max_sprint" },
-  { id = "back_box_squat" },
-  { id = "zercher_box_squat" },
-  { id = "box_jump" },
-  { id = "depth_drop" },
+  { id = "ssb_box_squat" },
+  { id = "single_arm_row" },
+  { id = "neck_isometric" },
+  { id = "neck_flexion" },
+  { id = "neck_flexion_side" },
 ]
 
 [[days]]
 day = "Friday"
 exercises = [
+  { id = "depth_drop_and_jump" },
   { id = "overhead_push_press" },
   { id = "incline_bench" },
-  { id = "nordic_curl" },
 ]
 
 [[days]]
 day = "Saturday"
 exercises = [
-  { id = "norwegian_conditioning" },
-  { id = "high_pull" },
+  { id = "norwegian_fitness" },
+  { id = "trap_bar_jump" },
   { id = "deadlift" },
 ]
 
@@ -200,18 +239,15 @@ exercises = [
 day = "Sunday"
 exercises = [
   { id = "max_sprint" },
-  { id = "zercher_box_squat" },
+  { id = "ssb_box_squat" },
   { id = "neck_isometric" },
   { id = "neck_flexion" },
   { id = "neck_flexion_side" },
 ]
 
 notes = [
-  "Attempt to add 2.5lb each week to upper body, 5lb each week to lower body. We're in season and this is a marathon, not a sprint",
-  "Use match weeks for de-loading and focus on conditioning, if lifting drop load to 50% of match week. We've enough for them for that to work",
-  "Norwegian 4x4 - warm up for 5-10 minutes, then 4 minutes at max sustainable pace, followed by 3 minutes walk or light jog. Repeat 4 times.",
-  "Regress Nordic Curls using bands first, and reducing incline second",
-  "Alternate snatch and clean grips for high pulls each session",
-  "If need to cut a workout short due to time availability prioritize the conditioning, then the sprinting, then the power, then the strength",
+  "Attempt to add weight each non-match week if you can. But we're in season and this is a marathon, not a sprint",
+  "Use match weeks for de-loading and focus on fitness. We've got enough for them for that to work",
+  "If you need to cut a workout short due to time availability prioritize the sprinting, then the power, the fitness, then the strength",
   "Drop sets, but keep reps, if feeling beat up and needing more recovery",
 ]

@@ -54,8 +54,6 @@
 // Document Title
 #align(center)[
   #text(size: 22pt, weight: "bold", fill: rgb("#1a1a1a"))[#title]
-  #v(0.1em)
-  #line(length: 60%, stroke: (paint: rgb("#666666"), thickness: 1pt))
 ]
 #v(0.6em)
 
@@ -83,8 +81,7 @@
   if day_exercises.len() == 0 {
     table_rows.push(table.cell(fill: row_fill, stroke: (bottom: stroke_day))[#day_cell])
     table_rows.push(table.cell(fill: row_fill, stroke: (bottom: stroke_day))[#focus_cell])
-    table_rows.push(table.cell(fill: row_fill, stroke: (right: none, bottom: stroke_day))[])
-    table_rows.push(table.cell(fill: row_fill, stroke: (left: none, bottom: stroke_day))[])
+    table_rows.push(table.cell(fill: row_fill, stroke: (bottom: stroke_day))[])
     row_counter += 1
   } else {
     for (ex_idx, ex_ref) in day_exercises.enumerate() {
@@ -98,25 +95,22 @@
         table_rows.push(table.cell(fill: row_fill, rowspan: day_exercises.len(), stroke: day_stroke)[#focus_cell])
       }
       
-      let ex_stroke = if is_last { (right: none, bottom: stroke_day) } else { (right: none) }
-      let rm_stroke = if is_last { (left: none, bottom: stroke_day) } else { (left: none) }
+      let ex_stroke = if is_last { (bottom: stroke_day) } else { (:) }
       
       table_rows.push(table.cell(fill: row_fill, stroke: ex_stroke)[#ex_line])
-      table_rows.push(table.cell(fill: row_fill, stroke: rm_stroke)[#rm_display])
       row_counter += 1
     }
   }
 }
 
 #table(
-  columns: (16%, 20%, 46%, 18%),
+  columns: (16%, 20%, 64%),
   stroke: stroke_normal,
   inset: (x: 7pt, y: 4pt),
-  align: (left, left, left, center),
+  align: (left, left, left),
   table.cell(fill: header_fill)[#text(fill: white)[#strong[Day]]],
   table.cell(fill: header_fill)[#text(fill: white)[#strong[Focus]]],
-  table.cell(fill: header_fill, stroke: (right: none))[#text(fill: white)[#strong[Exercise - Sets × Reps]]],
-  table.cell(fill: header_fill, stroke: (left: none))[#text(fill: white)[#strong[1RM %]]],
+  table.cell(fill: header_fill)[#text(fill: white)[#strong[Exercise - Sets × Reps]]],
   ..table_rows,
 )
 
